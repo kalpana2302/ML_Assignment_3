@@ -1,0 +1,14 @@
+data/
+checkpoints/
+cifar10-ml-assignment3/
+__pycache__/
+*.pyc
+*.pt
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.pdf
+!figures/*.pdf
+!report/figures/*.pdf
